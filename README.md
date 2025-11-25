@@ -1,3 +1,1 @@
-# About the project
-
-EED's assignment.
+Esto es un proyecto en el que descargamos en remoto lo subimos a nuestro github local, descargamos ramas, agregamos ficheros como authors o readme, mezclamos ramas, hacemos commits, creamos ramas etc.
